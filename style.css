@@ -31,7 +31,8 @@ img { max-width: 100%; }
 .skip-link {
   position: absolute;
   left: 1rem;
-  top: -5rem;
+  top: 0;
+  transform: translateY(-150%);
   z-index: 20;
   background: var(--accent);
   color: var(--accent-dark);
@@ -39,7 +40,7 @@ img { max-width: 100%; }
   border-radius: 0 0 12px 12px;
   font-weight: 700;
 }
-.skip-link:focus { top: 0; }
+.skip-link:focus { transform: translateY(0); }
 
 .site-nav {
   position: sticky;
